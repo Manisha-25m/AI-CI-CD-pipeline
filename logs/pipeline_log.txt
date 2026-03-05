@@ -1,0 +1,11 @@
+Build started...
+
+Step 1: Install dependencies
+npm install
+
+Error: network timeout
+
+Step 2: Run tests
+Tests failed
+
+Pipeline failed
